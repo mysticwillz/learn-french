@@ -34,9 +34,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      translate="no"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased notranslate`}
     >
-      <body className="min-h-full flex flex-col bg-[#08080d] text-[#f0f0f5]">
+      <head>
+        <meta name="google" content="notranslate" />
+      </head>
+      <body className="min-h-full flex flex-col bg-[#08080d] text-[#f0f0f5]" translate="no">
         {children}
       </body>
     </html>
